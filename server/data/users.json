@@ -1,0 +1,10 @@
+[
+  {
+    "_id": "testuser123",
+    "name": "Admin User",
+    "email": "admin@scoreapp.com",
+    "password": "$2b$10$1G3tVh8A.KzrJuMdaGlzR.xYsOghZ1MmQjU/80wAFDZH5scEIqC9K",
+    "avatar": "",
+    "createdAt": "2026-03-22T20:27:22.189Z"
+  }
+]
